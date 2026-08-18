@@ -1,0 +1,13 @@
+{
+  "prompt_name": "demo.prompt",
+  "version_id": "2026-08-12T15-31-48-681348_985ed5",
+  "created_at": "2026-08-12T15:31:48.682654",
+  "note": "refine prompt",
+  "restored_from": null,
+  "description": "更新后的 Prompt",
+  "system_template_path": "templates/demo/prompt.system.md",
+  "user_template_path": "templates/demo/prompt.user.md",
+  "temperature": 0.2,
+  "max_tokens": 1200,
+  "output_format": "json"
+}

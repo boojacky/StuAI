@@ -1,0 +1,8 @@
+{
+  "description": "v1",
+  "system_template": "templates/demo/prompt.system.md",
+  "user_template": "templates/demo/prompt.user.md",
+  "temperature": 0.4,
+  "max_tokens": 800,
+  "output_format": "json"
+}

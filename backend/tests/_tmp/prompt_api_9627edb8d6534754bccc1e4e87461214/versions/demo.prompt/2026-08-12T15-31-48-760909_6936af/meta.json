@@ -1,0 +1,13 @@
+{
+  "prompt_name": "demo.prompt",
+  "version_id": "2026-08-12T15-31-48-760909_6936af",
+  "created_at": "2026-08-12T15:31:48.761210",
+  "note": "v2",
+  "restored_from": null,
+  "description": "v2",
+  "system_template_path": "templates/demo/prompt.system.md",
+  "user_template_path": "templates/demo/prompt.user.md",
+  "temperature": 0.2,
+  "max_tokens": 1200,
+  "output_format": "json"
+}
